@@ -14,3 +14,8 @@ In de post [Wat is een goede frontend developer](https://css-tricks.com/what-mak
 
 ### Label A
 - Label A werkt veel met TypeScript. Zij werken wat minder aan website en wat meer aan (web) apps.
+
+## Wat nog doen?
+Ik ben een groot gedeelte van m'n notities kwijt, dus even kijken waar je die vandaan kan toveren.
+
+Zelfde geldt voor 'het' antwoord op de vraag. Die had ik ook al ergens staan.
