@@ -18,8 +18,12 @@ Ik kwam erachter dat je met Node verbinding kan maken met een database en vervol
 
 Daarnaast was het ook allemaal weer even wennen in het begin. Ik had daarvoor al best veel gedaan met Vue & React en om dan in Vanilla dingen te gaan doen, was echt wennen. Eerlijk gezegd wist ik niet eens dat al deze dingen ook in Vanilla konden, terwijl dat natuurlijk hartstikke raar is. Frameworks zijn bovenop Vanilla gemaakt, dus natuurlijk kan het.
 
+Misschien hoorde het niet helemaal bij het vak, maar ik heb ook veel geleerd op het gebied van documentatie. Ik vond het erg leuk om mijzelf hierin de verdiepen (README). Daar heb ik de rest van de vakken ook profijt van gehad.
+
 ### PWA
 Bij het van Progressive Web Apps heb ik toch wel het meeste geleerd over Node. Hiervoor had ik er (m.u.v. WAFS) niet echt mee gewerkt. Tijdens het vak heb ik mij hier enorm in verdiept en eigenlijk had ik continu te weinig tijd. Service Workers is ook weer iets wat ik geleerd heb, maar natuurlijk ook de build scripts.
+
+Ook heb ik veel geleerd over folder structure. Ik heb mij verdiept in MVC en dit direct toegepast. Ik ben echt het hele vaak bezig geweest met nieuwe dingen. Dat maakte het soms wel frustrerend, omdat het leek alsof er steeds meer bij kwam kijken. Ik heb overal wat van opgepikt en de rest heb ik ergens in een lange Trello lijst gezet. Hier kijk ik later nog naar (of niet).
 
 ### BT
 Hier heb ik veel geleerd over Progressive Enhancement. Ik had er hiervoor nog nooit over gehoord. Ik begreep ik niet waarom zouden mensen JavaScript uitzetten bijvoorbeeld? Progressive Enhancement is als het ware een mindset die je moet hebben. Het is heel verleidelijk om hele fancy apps te maken met veel animaties. Alleen zorg er eerst maar eens voor dat iedereen überhaupt de site kan zien. Dan kun je daarna wel nieuwe dingen toevoegen.
