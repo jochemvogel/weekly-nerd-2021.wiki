@@ -2,9 +2,6 @@
 
 *LINK*
 
-(Idee: How To Create A Static Nuxt Site With The Headless Strapi CMS (And GraphQL))
-=> Dave gebruikte geen CMS voor z'n eigen website, omdat die dan requests moest doen. Maar dat hoeft helemaal niet als je met een headless CMS en webhooks werkt.
-
 ## Question
 
 In de verschillende vakken die je hebt gevolgd zijn technieken en werkwijzen aan bod gekomen die een "echte" frontender ook doet: prototypen, experimenteren, ingewikkelde code, simpele code, onderzoeken, testen, lezen, documenteren, en heel veel HTML, CSS en JS, op de client en op de server. Welke onderwerpen hebben de meeste indruk op je gemaakt? Een gastspreker of een test? Een inzicht tijdens een Discord-sessie met een van de student-assistenten? Schrijf per vak wat je hebt geleerd en wat je meeneemt als frontender.
