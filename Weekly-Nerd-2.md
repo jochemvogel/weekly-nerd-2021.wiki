@@ -1,6 +1,6 @@
 ## Article
 
-*LINK*
+[Link](https://jochemvogel.medium.com/how-to-create-a-static-nuxt-blog-with-the-headless-strapi-cms-and-graphql-a9cfb3d55cef)
 
 ## Question
 
