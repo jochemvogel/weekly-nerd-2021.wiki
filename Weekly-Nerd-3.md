@@ -22,6 +22,11 @@ Daarnaast was het ook allemaal weer even wennen in het begin. Ik had daarvoor al
 Bij het van Progressive Web Apps heb ik toch wel het meeste geleerd over Node. Hiervoor had ik er (m.u.v. WAFS) niet echt mee gewerkt. Tijdens het vak heb ik mij hier enorm in verdiept en eigenlijk had ik continu te weinig tijd. Service Workers is ook weer iets wat ik geleerd heb, maar natuurlijk ook de build scripts.
 
 ### BT
+Hier heb ik veel geleerd over Progressive Enhancement. Ik had er hiervoor nog nooit over gehoord. Ik begreep ik niet waarom zouden mensen JavaScript uitzetten bijvoorbeeld? Progressive Enhancement is als het ware een mindset die je moet hebben. Het is heel verleidelijk om hele fancy apps te maken met veel animaties. Alleen zorg er eerst maar eens voor dat iedereen überhaupt de site kan zien. Dan kun je daarna wel nieuwe dingen toevoegen.
+
+Daarnaast heb ik geleerd dat je echt moet testen in verschillende browsers. Ik had bijvoorbeeld een `datetime-local` gebruikt, maar Firefox ondersteund dat helemaal niet. De oude browser die ik testte ondersteunde nog niet eens `time`, waardoor ik het uiteindelijk op heb gelost door met een `input text`. Dit had ik dus echt niet geweten als ik niet had getest.
+
+Het meeste dat mij bijgebleven is, is echt het stuk over de mindset die je moet hebben. Eerst semantische HTML. Dan dat stylen met CSS en dan pas JavaScript. In het verleden gebruikte ik nog wel eens een `h3` waar eigenlijk een `h2` hoorde. Dat deed ik puur voor styling redenen. Dat doe ik dus nu nooit meer.
 
 ### HCD
 Dit was denk ik wel het vaak waar ik (indirect) het meeste geleerd heb. Niet echt praktisch kennis (zoals designen en developen), maar meer een de manier van denken. Het testen met Roger was echt heel bizar. Ik had nooit verwacht dat iemand zo veel moeite zou hebben met het internet.
