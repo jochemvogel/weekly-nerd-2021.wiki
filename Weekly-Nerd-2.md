@@ -1,6 +1,6 @@
 ## Article
 
-[Link](https://jochemvogel.medium.com/how-to-create-a-static-nuxt-blog-with-the-headless-strapi-cms-and-graphql-a9cfb3d55cef)
+[How To Create And Deploy A Static Nuxt Blog With The Headless Strapi CMS (And GraphQL)](https://jochemvogel.medium.com/how-to-create-a-static-nuxt-blog-with-the-headless-strapi-cms-and-graphql-a9cfb3d55cef)
 
 ## Question
 
