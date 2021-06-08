@@ -1,6 +1,6 @@
 ## Article
 
-*LINK*
+[How To Cache Dynamic Pages On Demand With A Service Worker In SvelteKit](https://jochemvogel.medium.com/how-to-cache-dynamic-pages-on-demand-with-a-service-worker-in-sveltekit-4b4a7652583d)
 
 ## Question
 
