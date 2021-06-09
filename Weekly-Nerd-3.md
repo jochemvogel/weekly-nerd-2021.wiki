@@ -2,9 +2,11 @@
 
 [How To Cache Dynamic Pages On Demand With A Service Worker In SvelteKit](https://jochemvogel.medium.com/how-to-cache-dynamic-pages-on-demand-with-a-service-worker-in-sveltekit-4b4a7652583d)
 
-![Requests](https://i.ibb.co/8gQc0Zv/Screenshot-2021-06-09-at-15-00-39.png)
-
 Krijg ik hier extra punten voor 😂
+
+Ze willen dat ik 'm repost op https://medium.com/geekculture of https://javascript.plainenglish.io/
+
+![Requests](https://i.ibb.co/8gQc0Zv/Screenshot-2021-06-09-at-15-00-39.png)
 
 ## Question
 
