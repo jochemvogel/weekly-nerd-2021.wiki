@@ -45,10 +45,9 @@ Ten slotte heb ik Firebase gebruikt als data management. Twijfelde nog tussen Mo
 ## Notes
 
 ### Mirabeau
+- Dave (Front-end) & Alex (Designer) gaven de talk(s)
 - Mirabeau is onderdeel van Cognizant (wereldwijd bedrijf)
 - Het ging onder andere over T-Shaped front-end developers. T-Shaped 'professionals' zijn mensen die zowel specialistisch, als brede kennis hebben. Dus op het gebied van front-end: Zijn goed in front-end, maar hebben ook kennis van design bijvoorbeeld.
-- Bij Mirabeau zitten de front-end developers dichter bij de designers, dan de developers (let op: dit is natuurlijk niet overal zo)
-
-
-## Wat nog doen?
-Antwoord iets uitbreiden. Had er nu geen zin meer in. Basis staan. Even goed nadenken over wat je precies geleerd hebt. Ook die talks bij betrekken. Open je boekie even en kijk of er nog toffe inzichten in staan.
+- Bij Mirabeau zitten de front-end developers dichter bij de designers, dan de developers (let op: dit is natuurlijk niet overal zo). 
+- Dave gaf aan dat er niets mis is met SPA frameworks, zo lang er maar SSG/SSR toegepast kan worden. Dit heeft weer te maken met PE. Op het moment dat iemand (voor welke reden dan ook) geen JS aan heeft staan, moet de app het nog wel doen. Niet dat er opeens staat `Please enable JavaScript to use this app.`
+- Pas ook op met frameworks. Ze helpen heel erg, maar zorg dat je de basis begrijpt en nooit bijvoorbeeld een 'React developer' wordt.
