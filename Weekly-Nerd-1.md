@@ -30,7 +30,7 @@ Ik denk dat als je dat kunt, dat je dan een frontend developer bent. Om vervolge
 - Label A werkt veel met React en TypeScript. Zij werken wat minder aan website en wat meer aan (web) apps.
 - Binnen Label A geven ze ook regelmatig workshops aan elkaar, zodat iedereen de nieuwste technieken eigen kan maken.
 - Ze lieten een case zien: Fastis. Dit is een roosterprogramma voor huisartsenposten.
-- Hij liet nog een screenshot zien met wat cijfers:
+- Hij liet nog een screenshot zien met wat cijfers van het project:
   - 2 Frontenders
   - 2 Backenders
   - 2 Designers
